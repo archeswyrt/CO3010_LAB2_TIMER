@@ -1,0 +1,4 @@
+exercise1.c:21:6:ex1_init	8	static
+exercise1.c:39:6:ex1_run	8	static
+exercise1.c:74:6:display7SEG	16	static
+exercise1.c:177:6:enable_SEG	16	static
